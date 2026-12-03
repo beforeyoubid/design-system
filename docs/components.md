@@ -39,6 +39,7 @@ import { IconArrowRight } from '@beforeyoubid/design-system/icons'
 
 - Items go inside their group: `SelectItem` in `SelectGroup`, `DropdownMenuItem` in `DropdownMenuGroup`, `CommandItem` in `CommandGroup`, `TabsTrigger` in `TabsList`.
 - `Dialog`, `Sheet` and `Drawer` always have a title (`DialogTitle`, …). Hide it with `className="sr-only"` if the design has none.
+- Every Dialog keeps a way out: the × (`showCloseButton`, on by default) or a Cancel/Close in the footer. Hide the × only when the footer has one. A Dialog ignores outside clicks; a Sheet with a form passes `disablePointerDismissal`.
 - Use the full card: `CardHeader`, `CardTitle`, `CardDescription`, `CardContent`, `CardFooter`.
 - `Avatar` always has an `AvatarFallback`.
 - To render a component as another element, use the `render` prop, not `asChild`:

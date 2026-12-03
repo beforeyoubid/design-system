@@ -4,6 +4,7 @@
  * Defaults are the shipped design. Edited by hand; the class edits in ui/drawer.tsx follow from these names. */
 
 [data-slot="drawer-overlay"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_drawer-overlay: var(--drawer-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }
