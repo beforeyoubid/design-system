@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- **A click outside a Dialog doesn't close it.** It closed on any click on the backdrop, so a stray click lost everything typed into a form dialog. `Dialog` now ignores it; Esc, the × and a Cancel (`DialogClose`) still close it. Pass `disablePointerDismissal={false}` for a dialog that should close on an outside click. AlertDialog already worked this way, and Sheet and Drawer still close on an outside click (pass `disablePointerDismissal` to a form sheet).
+- **Modal backdrops dim without blurring.** Dialog, AlertDialog, Sheet and Drawer backdrops blurred the page behind them, so people couldn't read what they were working from. They now dim it only, as `--dialog-overlay` and its siblings set.
+
 ## 2.0.1
 
 ### Breaking

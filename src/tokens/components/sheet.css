@@ -4,6 +4,7 @@
  * Defaults are the shipped design. Edited by hand; the class edits in ui/sheet.tsx follow from these names. */
 
 [data-slot="sheet-overlay"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_sheet-overlay: var(--sheet-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }

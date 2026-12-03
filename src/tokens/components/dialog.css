@@ -4,6 +4,7 @@
  * Defaults are the shipped design. Edited by hand; the class edits in ui/dialog.tsx follow from these names. */
 
 [data-slot="dialog-overlay"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_dialog-overlay: var(--dialog-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }

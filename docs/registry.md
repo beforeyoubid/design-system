@@ -326,9 +326,9 @@ Form layout parts: FieldGroup, Field, FieldLabel, FieldDescription, FieldError, 
 
 **Exports:** `Field`, `FieldLabel`, `FieldDescription`, `FieldError`, `FieldGroup`, `FieldLegend`, `FieldSeparator`, `FieldSet`, `FieldContent`, `FieldTitle`
 
-<details><summary>21 component tokens</summary>
+<details><summary>23 component tokens</summary>
 
-`--field-set-gap` `--field-set-with-choices-gap` `--field-legend-font-weight` `--field-legend-foreground` `--field-group-gap` `--field-group-checkbox-group-gap` `--field-gap` `--field-content-gap` `--field-label-gap` `--field-label-font-weight` `--field-label-foreground` `--field-label-disabled-opacity` `--field-description-font-weight` `--field-description-foreground` `--field-separator-height` `--field-separator-content` `--field-separator-content-padding-x` `--field-separator-content-foreground` `--field-error-font-weight` `--field-error-foreground` `--field-label-required-foreground`
+`--field-set-gap` `--field-set-with-choices-gap` `--field-legend-font-weight` `--field-legend-foreground` `--field-group-gap` `--field-group-checkbox-group-gap` `--field-gap` `--field-content-gap` `--field-label-gap` `--field-label-font-weight` `--field-label-foreground` `--field-label-font-size` `--field-label-leading` `--field-label-disabled-opacity` `--field-description-font-weight` `--field-description-foreground` `--field-separator-height` `--field-separator-content` `--field-separator-content-padding-x` `--field-separator-content-foreground` `--field-error-font-weight` `--field-error-foreground` `--field-label-required-foreground`
 
 </details>
 
@@ -392,9 +392,9 @@ A single-line text field. Wrap it in InputGroup to add icons, buttons or text in
 
 **Exports:** `Input`
 
-<details><summary>13 component tokens</summary>
+<details><summary>15 component tokens</summary>
 
-`--input-radius` `--input-border` `--input-fill` `--input-padding-x` `--input-foreground` `--input-placeholder` `--input-focus-border` `--input-focus-ring` `--input-invalid-border` `--input-disabled` `--input-disabled-foreground` `--input-height` `--input-padding-y`
+`--input-radius` `--input-border` `--input-fill` `--input-padding-x` `--input-foreground` `--input-placeholder` `--input-focus-border` `--input-focus-ring` `--input-invalid-border` `--input-disabled` `--input-disabled-foreground` `--input-height` `--input-padding-y` `--input-font-size` `--input-leading`
 
 </details>
 
@@ -580,9 +580,9 @@ Pick one or more options from a list. For type-to-filter use Combobox.
 
 **Exports:** `Select`, `SelectContent`, `SelectGroup`, `SelectItem`, `SelectLabel`, `SelectScrollDownButton`, `SelectScrollUpButton`, `SelectSeparator`, `SelectTrigger`, `SelectValue`, `SelectChip`, `SelectChipOverflow`, `SelectFooter`, `selectItemVariants`
 
-<details><summary>63 component tokens</summary>
+<details><summary>65 component tokens</summary>
 
-`--select-trigger-height` `--select-trigger-gap` `--select-trigger-radius` `--select-trigger-border` `--select-trigger` `--select-trigger-padding-x` `--select-trigger-foreground` `--select-trigger-hover-border` `--select-trigger-focus-border` `--select-trigger-focus-ring` `--select-trigger-placeholder` `--select-trigger-open-border` `--select-trigger-open` `--select-trigger-open-foreground` `--select-trigger-open-ring` `--select-trigger-invalid-border` `--select-trigger-disabled` `--select-trigger-disabled-foreground` `--select-trigger-sm-height` `--select-icon-size` `--select-icon-foreground` `--select-icon-open-foreground` `--select-icon-disabled-foreground` `--select-clear-foreground` `--select-clear-hover-foreground` `--select-clear-focus-ring` `--select-chip` `--select-chip-foreground` `--select-chip-height` `--select-chip-radius` `--select-chip-overflow` `--select-chip-overflow-foreground` `--select-content-radius` `--select-content-border` `--select-content` `--select-content-padding` `--select-content-foreground` `--select-content-shadow` `--select-label-padding-x` `--select-label-foreground` `--select-item-min-height` `--select-item-radius` `--select-item-padding-y` `--select-item-foreground` `--select-item-highlighted` `--select-item-focus` `--select-item-selected` `--select-item-selected-foreground` `--select-item-disabled-foreground` `--select-item-checkbox` `--select-item-checkbox-border` `--select-item-checkbox-checked` `--select-item-checkbox-checked-foreground` `--select-item-check-foreground` `--select-item-meta-foreground` `--select-separator-height` `--select-separator` `--select-scroll-up-button` `--select-scroll-up-button-padding-y` `--select-scroll-up-button-foreground` `--select-scroll-down-button` `--select-scroll-down-button-padding-y` `--select-scroll-down-button-foreground`
+`--select-trigger-height` `--select-trigger-gap` `--select-trigger-radius` `--select-trigger-border` `--select-trigger` `--select-trigger-padding-x` `--select-trigger-foreground` `--select-trigger-hover-border` `--select-trigger-focus-border` `--select-trigger-focus-ring` `--select-trigger-placeholder` `--select-trigger-open-border` `--select-trigger-open` `--select-trigger-open-foreground` `--select-trigger-open-ring` `--select-trigger-invalid-border` `--select-trigger-disabled` `--select-trigger-disabled-foreground` `--select-trigger-sm-height` `--select-trigger-font-size` `--select-trigger-leading` `--select-icon-size` `--select-icon-foreground` `--select-icon-open-foreground` `--select-icon-disabled-foreground` `--select-clear-foreground` `--select-clear-hover-foreground` `--select-clear-focus-ring` `--select-chip` `--select-chip-foreground` `--select-chip-height` `--select-chip-radius` `--select-chip-overflow` `--select-chip-overflow-foreground` `--select-content-radius` `--select-content-border` `--select-content` `--select-content-padding` `--select-content-foreground` `--select-content-shadow` `--select-label-padding-x` `--select-label-foreground` `--select-item-min-height` `--select-item-radius` `--select-item-padding-y` `--select-item-foreground` `--select-item-highlighted` `--select-item-focus` `--select-item-selected` `--select-item-selected-foreground` `--select-item-disabled-foreground` `--select-item-checkbox` `--select-item-checkbox-border` `--select-item-checkbox-checked` `--select-item-checkbox-checked-foreground` `--select-item-check-foreground` `--select-item-meta-foreground` `--select-separator-height` `--select-separator` `--select-scroll-up-button` `--select-scroll-up-button-padding-y` `--select-scroll-up-button-foreground` `--select-scroll-down-button` `--select-scroll-down-button-padding-y` `--select-scroll-down-button-foreground`
 
 </details>
 
@@ -730,9 +730,9 @@ A multi-line text field.
 
 **Exports:** `Textarea`
 
-<details><summary>12 component tokens</summary>
+<details><summary>14 component tokens</summary>
 
-`--textarea-radius` `--textarea-border` `--textarea` `--textarea-padding-x` `--textarea-foreground` `--textarea-placeholder` `--textarea-focus-border` `--textarea-focus-ring` `--textarea-invalid-border` `--textarea-disabled` `--textarea-disabled-foreground` `--textarea-padding-y`
+`--textarea-radius` `--textarea-border` `--textarea` `--textarea-padding-x` `--textarea-foreground` `--textarea-placeholder` `--textarea-focus-border` `--textarea-focus-ring` `--textarea-invalid-border` `--textarea-disabled` `--textarea-disabled-foreground` `--textarea-padding-y` `--textarea-font-size` `--textarea-leading`
 
 </details>
 

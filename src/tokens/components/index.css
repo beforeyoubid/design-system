@@ -75,6 +75,7 @@
 [data-slot="alert-dialog-overlay"],
 [class*="(--_alert-dialog-overlay-"],
 [class*="(--_alert-dialog-overlay)"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_alert-dialog-overlay: var(--alert-dialog-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }
@@ -1618,6 +1619,7 @@
 [data-slot="dialog-overlay"],
 [class*="(--_dialog-overlay-"],
 [class*="(--_dialog-overlay)"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_dialog-overlay: var(--dialog-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }
@@ -1721,6 +1723,7 @@
 [data-slot="drawer-overlay"],
 [class*="(--_drawer-overlay-"],
 [class*="(--_drawer-overlay)"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_drawer-overlay: var(--drawer-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }
@@ -3640,6 +3643,7 @@
 [data-slot="sheet-overlay"],
 [class*="(--_sheet-overlay-"],
 [class*="(--_sheet-overlay)"] {
+  /* @remove supports-backdrop-filter:backdrop-blur-xs */
   /* Fill colour of the overlay. */
   --_sheet-overlay: var(--sheet-overlay, color-mix(in oklab, var(--dark-100) 50%, transparent));
 }
