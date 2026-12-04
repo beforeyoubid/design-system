@@ -15,6 +15,11 @@
 
 - **TimePicker panel border is lighter.** The panel that opens from the field has a `dark-15` border (was `dark-45`). The field itself keeps its `dark-45` border.
 
+### Fixed
+
+- **Arrow keys move between days in the Calendar.** The arrow keys, Home / End and Page Up / Page Down did nothing: the calendar tracked the new day but never moved the browser's focus to it. They now move focus as expected in every calendar, including the DateRangePicker, and Enter picks the focused day.
+- **Calendar focus ring hugs the day.** A focused day showed a navy ring standing off the day circle with a white gap, cut off by the next day. The ring now sits just inside the circle, so it's whole on every day, the lime start and end days included.
+
 ## 2.0.1
 
 ### Breaking
