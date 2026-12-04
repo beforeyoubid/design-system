@@ -6,7 +6,7 @@ Import from the package root: `import { Button } from '@beforeyoubid/design-syst
 
 Component tokens change a component's look without touching its code: set them in the app's CSS on `:root` or on a class around the area. See [components.md](./components.md#changing-how-a-component-looks).
 
-[Accordion](#accordion) · [Alert](#alert) · [AlertDialog](#alertdialog) · [AspectRatio](#aspectratio) · [Attachment](#attachment) · [Avatar](#avatar) · [Badge](#badge) · [Breadcrumb](#breadcrumb) · [Button](#button) · [ButtonGroup](#buttongroup) · [BYBAreaChart](#bybareachart) · [BYBBarChart](#bybbarchart) · [Calendar](#calendar) · [Card](#card) · [Carousel](#carousel) · [Chart](#chart) · [Checkbox](#checkbox) · [Collapsible](#collapsible) · [Combobox](#combobox) · [Command](#command) · [ContextMenu](#contextmenu) · [Counter](#counter) · [Dialog](#dialog) · [Drawer](#drawer) · [DropdownMenu](#dropdownmenu) · [Empty](#empty) · [Field](#field) · [FileDropZone](#filedropzone) · [FileUpload](#fileupload) · [HoverCard](#hovercard) · [IconTile](#icontile) · [InlineLink](#inlinelink) · [Input](#input) · [InputGroup](#inputgroup) · [InputOTP](#inputotp) · [Item](#item) · [Kbd](#kbd) · [Label](#label) · [Menubar](#menubar) · [NativeSelect](#nativeselect) · [NavigationMenu](#navigationmenu) · [Pagination](#pagination) · [Popover](#popover) · [Progress](#progress) · [RadioGroup](#radiogroup) · [Resizable](#resizable) · [ScoreGauge](#scoregauge) · [ScrollArea](#scrollarea) · [Select](#select) · [Separator](#separator) · [Sheet](#sheet) · [Sidebar](#sidebar) · [Skeleton](#skeleton) · [Slider](#slider) · [Spinner](#spinner) · [StatCard](#statcard) · [Stepper](#stepper) · [Switch](#switch) · [Table](#table) · [Tabs](#tabs) · [Textarea](#textarea) · [TimePicker](#timepicker) · [Toast](#toast) · [Toggle](#toggle) · [ToggleGroup](#togglegroup) · [Tooltip](#tooltip)
+[Accordion](#accordion) · [Alert](#alert) · [AlertDialog](#alertdialog) · [AspectRatio](#aspectratio) · [Attachment](#attachment) · [Avatar](#avatar) · [Badge](#badge) · [Breadcrumb](#breadcrumb) · [Button](#button) · [ButtonGroup](#buttongroup) · [BYBAreaChart](#bybareachart) · [BYBBarChart](#bybbarchart) · [Calendar](#calendar) · [Card](#card) · [Carousel](#carousel) · [Chart](#chart) · [Checkbox](#checkbox) · [Collapsible](#collapsible) · [Combobox](#combobox) · [Command](#command) · [ContextMenu](#contextmenu) · [Counter](#counter) · [DateRangePicker](#daterangepicker) · [Dialog](#dialog) · [Drawer](#drawer) · [DropdownMenu](#dropdownmenu) · [Empty](#empty) · [Field](#field) · [FileDropZone](#filedropzone) · [FileUpload](#fileupload) · [HoverCard](#hovercard) · [IconTile](#icontile) · [InlineLink](#inlinelink) · [Input](#input) · [InputGroup](#inputgroup) · [InputOTP](#inputotp) · [Item](#item) · [Kbd](#kbd) · [Label](#label) · [Menubar](#menubar) · [NativeSelect](#nativeselect) · [NavigationMenu](#navigationmenu) · [Pagination](#pagination) · [Popover](#popover) · [Progress](#progress) · [RadioGroup](#radiogroup) · [Resizable](#resizable) · [ScoreGauge](#scoregauge) · [ScrollArea](#scrollarea) · [Select](#select) · [Separator](#separator) · [Sheet](#sheet) · [Sidebar](#sidebar) · [Skeleton](#skeleton) · [Slider](#slider) · [Spinner](#spinner) · [StatCard](#statcard) · [Stepper](#stepper) · [Switch](#switch) · [Table](#table) · [Tabs](#tabs) · [Textarea](#textarea) · [TimePicker](#timepicker) · [Toast](#toast) · [Toggle](#toggle) · [ToggleGroup](#togglegroup) · [Tooltip](#tooltip)
 
 ## Accordion
 
@@ -269,6 +269,18 @@ A headline stat that counts up to its value ("1,200+") with a label under it. Fo
 <details><summary>6 component tokens</summary>
 
 `--counter-value-navy-foreground` `--counter-value-lime-foreground` `--counter-value-white-foreground` `--counter-label-navy-foreground` `--counter-label-lime-foreground` `--counter-label-white-foreground`
+
+</details>
+
+## DateRangePicker
+
+A field that opens two months side by side for picking a start and end date, with the range and Cancel / Apply in the footer. Use Calendar on its own for an always-visible grid.
+
+**Exports:** `DateRangePicker`
+
+<details><summary>26 component tokens</summary>
+
+`--date-range-picker-height` `--date-range-picker-radius` `--date-range-picker-padding-x` `--date-range-picker` `--date-range-picker-border` `--date-range-picker-foreground` `--date-range-picker-placeholder-foreground` `--date-range-picker-icon-foreground` `--date-range-picker-focus-border` `--date-range-picker-focus-ring` `--date-range-picker-open-border` `--date-range-picker-open` `--date-range-picker-open-foreground` `--date-range-picker-disabled` `--date-range-picker-content-radius` `--date-range-picker-content-border` `--date-range-picker-content-shadow` `--date-range-picker-content-padding` `--date-range-picker-content-range-radius` `--date-range-picker-content-gap` `--date-range-picker-footer-border` `--date-range-picker-footer-padding-y` `--date-range-picker-footer-foreground` `--date-range-picker-footer-cancel` `--date-range-picker-footer-cancel-hover` `--date-range-picker-footer-cancel-foreground`
 
 </details>
 

@@ -425,8 +425,9 @@ Solid (`appearance="solid"`): gray dark-75 + white · mint mint-75 + white · li
 - Disabled: `bg-light-l2 text-dark-45`. Its label dims to 50% with it (`--field-label-disabled-opacity`), and so does a file upload's hint.
 - Label, hint and error come from `Field`, `FieldLabel`, `FieldDescription` and `FieldError`; `FieldLabel required` adds a mint asterisk. Groups of fields use `FieldSet` with `FieldLegend` and a `FieldGroup`, with a `FieldSeparator` between sections. Apps build forms with `@beforeyoubid/form`, whose `InputField`, `SelectField` and `DateField` compose these parts.
 - `Select` rows take `meta` (right side of the row, e.g. a count or `<ColorDot />`); on single-select rows a `meta` replaces the trailing check and the mint row fill marks the selection. `SelectTrigger onClear={…}` shows an × beside the chevron (`IconX`, `dark-75`, hover `dark-100`, no background; pass it only while something is selected), and `SelectChip` / `SelectChipOverflow` ("+N") render selected values in the field. Multi-select lists end with an "N selected · CLEAR" footer (`SelectFooter`); CLEAR is `text-overline` (uppercase) in `mint-75`, hover `mint-90`.
-- `TimePicker` has a 40px trigger and scrollable hour / minute columns: 24-hour (no AM/PM), selected value in lime like the calendar's selected day; columns scroll without a visible scrollbar (`no-scrollbar`). `formatDateDMY` shows a date as DD/MM/YYYY.
-- Resting border `dark-45` on every form control and menu: Input, Textarea, InputGroup, InputOTP, Select trigger (its options panel keeps `light-l3`), DatePicker / TimePicker trigger and panel, Checkbox and Radio boxes, and checkbox / radio choice cards. DropdownMenu keeps the lighter `dark-15` on its panel, card trigger, card items and checkbox-item boxes, with `mint-45` on a highlighted card item. Checkbox ticks are navy. Select trigger hover `dark-75`. Focus, open, checked and invalid states keep mint-45 / error-75.
+- `TimePicker` has a 40px trigger and, when clicked, a panel with a `dark-15` border and scrollable hour / minute columns: 24-hour (no AM/PM), selected value in lime like the calendar's selected day; columns scroll without a visible scrollbar (`no-scrollbar`). `formatDateDMY` shows a date as DD/MM/YYYY.
+- `DateRangePicker` has the same 40px field (calendar icon, mint while open) and opens a panel with two months side by side from `md` up (stacked on a phone): November and December 2026 style, month names `text-body-4 font-semibold` navy, weekdays `text-caption-1`, start and end days in lime circles, the days between on a square-edged `light-l2` band with no gaps between weeks, today in a `light-l2` circle. The footer, under a `light-l3` line, shows the picked range ("01/11/2026 – 30/11/2026", `text-body-4 font-medium` navy) with Cancel (`light-l2` fill, navy text) and Apply (lime, off until both ends are picked). Picks are a draft until Apply; Cancel, Escape or clicking away keeps the applied range. Props: `value` / `defaultValue` / `onValueChange` (fires on Apply), `numberOfMonths` (default 2), `disabledDates` (e.g. `{ before: new Date() }`), `placeholder`, `emptyLabel`, `cancelLabel`, `applyLabel`, `disabled`, `aria-invalid`. Opening puts focus on the start day (or today).
+- Resting border `dark-45` on every form control and menu: Input, Textarea, InputGroup, InputOTP, Select trigger (its options panel keeps `light-l3`), DatePicker / TimePicker trigger (the TimePicker's open panel has a lighter `dark-15` border), Checkbox and Radio boxes, and checkbox / radio choice cards. DropdownMenu keeps the lighter `dark-15` on its panel, card trigger, card items and checkbox-item boxes, with `mint-45` on a highlighted card item. Checkbox ticks are navy. Select trigger hover `dark-75`. Focus, open, checked and invalid states keep mint-45 / error-75.
 - Checkbox, Radio, Switch: mint-checked; `RadioGroup` sizes `sm` / `md` / `lg`; labels `text-body-5 font-semibold text-navy`, descriptions `text-dark-75`.
 
 ### Card
@@ -1300,6 +1301,40 @@ Contrast pairs that fall under WCAG AA are listed in `scripts/tokens/contrast-ex
 | `--counter-label-navy-foreground` | Text colour of the label (navy variant). | `var(--dark-75)` |
 | `--counter-label-lime-foreground` | Text colour of the label (lime variant). | `var(--dark-75)` |
 | `--counter-label-white-foreground` | Text colour of the label (white variant). | `var(--white)` |
+
+</details>
+
+<details>
+<summary><strong>date-range-picker</strong> (26)</summary>
+
+| Component token | What it changes | Default |
+|---|---|---|
+| `--date-range-picker-height` | Height of the field. | `calc(var(--spacing) * 10)` |
+| `--date-range-picker-radius` | Corner radius of the field. | `var(--radius-lg)` |
+| `--date-range-picker-padding-x` | Horizontal padding of the field. | `calc(var(--spacing) * 3)` |
+| `--date-range-picker` | Fill colour of the field. | `var(--white)` |
+| `--date-range-picker-border` | Border colour of the field. | `var(--dark-45)` |
+| `--date-range-picker-foreground` | Text colour of the chosen range in the field. | `var(--dark-100)` |
+| `--date-range-picker-placeholder-foreground` | Text colour of the placeholder. | `var(--dark-90)` |
+| `--date-range-picker-icon-foreground` | Colour of the calendar icon. | `var(--dark-75)` |
+| `--date-range-picker-focus-border` | Border colour of the field when focused. | `var(--mint-45)` |
+| `--date-range-picker-focus-ring` | Ring colour of the field when focused or open. | `color-mix(in oklab, var(--mint-45) 30%, transparent)` |
+| `--date-range-picker-open-border` | Border colour of the field while open. | `var(--mint-45)` |
+| `--date-range-picker-open` | Fill colour of the field while open. | `var(--mint-l4)` |
+| `--date-range-picker-open-foreground` | Text and icon colour of the field while open. | `var(--mint-75)` |
+| `--date-range-picker-disabled` | Fill colour of the field when disabled. | `var(--light-l2)` |
+| `--date-range-picker-content-radius` | Corner radius of the panel. | `var(--radius-2xl)` |
+| `--date-range-picker-content-border` | Border colour of the panel. | `var(--light-l3)` |
+| `--date-range-picker-content-shadow` | Shadow of the panel. | `0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)` |
+| `--date-range-picker-content-padding` | Padding around the months and the footer. | `calc(var(--spacing) * 5)` |
+| `--date-range-picker-content-range-radius` | Corner radius of the grey band at the ends of each week row (0 = square, as designed). | `0` |
+| `--date-range-picker-content-gap` | Gap between months side by side. | `calc(var(--spacing) * 8)` |
+| `--date-range-picker-footer-border` | Colour of the line above the footer. | `var(--light-l3)` |
+| `--date-range-picker-footer-padding-y` | Vertical padding of the footer. | `calc(var(--spacing) * 4)` |
+| `--date-range-picker-footer-foreground` | Text colour of the picked range in the footer. | `var(--navy)` |
+| `--date-range-picker-footer-cancel` | Fill colour of the cancel button. | `var(--light-l2)` |
+| `--date-range-picker-footer-cancel-hover` | Fill colour of the cancel button when hovered. | `var(--light-l3)` |
+| `--date-range-picker-footer-cancel-foreground` | Text colour of the cancel button. | `var(--navy)` |
 
 </details>
 
