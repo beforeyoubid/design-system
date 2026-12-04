@@ -1,5 +1,25 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- **InlineLink.** A link that looks like the text (link) button: semibold, UPPERCASE with button tracking, underlined on hover, for use inside or after a sentence. Variants `default` (mint-75, mint-90 on hover), `navy`, `destructive` and `white` (for dark sections); sizes `sm` (12px), `md` (14px, default) and `lg` (16px); `disabled`. Renders an `<a>`, or a router link through `render`.
+- **StatCard.** A dashboard stat (title with an optional info tooltip, set with `info` on `StatCardTitle`, value, and a status line with an icon) in a white card ringed by a halo that pulses in the status colour. Variants `default`, `success`, `warning` and `error`; `motion="none"` stops the pulse, and it never pulses for people who turn on reduced motion. New motion token `animate-halo-pulse`.
+- **DateRangePicker.** A date range field: it opens two months side by side with the start and end days in lime and a grey band between them, and a footer with the picked range and Cancel / Apply. Picks only take effect on Apply. `value` / `defaultValue` / `onValueChange`, `numberOfMonths`, `disabledDates` and label props.
+- **Card tabs.** `TabsList variant="card"` shows each tab as a card: a round icon, a coloured dot, a semibold title and a description line ("26 jobs this period"), set with `icon`, `dot` and `description` on `TabsTrigger`. Hover gives a mint border; the selected card turns light mint with a thicker mint border, a mint icon and a tick.
+- **StatCard status icon props.** `icon` on `StatCardStatus` replaces the variant's icon, and `icon={null}` removes it.
+- **ScoreGauge.** A score out of 100 on a half dial of ticks coloured by band (Improve under 70, Rising 70–89, Top 90 and over), with a marker at the score, the status, the points to the next band and a legend. Navy (default) or white surface, sizes `sm` / `md` / `lg`, and `compact` for a dial with just the score and status. Props for the rest: `actionLabel` with `onAction` or `actionHref` adds the button, `statusLabel` and `description` replace the text (`null` hides them), `labels` renames the bands, and `legend="none"` / `scale="none"` hide the legend and the 0–100 labels.
+
+### Changed
+
+- **TimePicker panel border is lighter.** The panel that opens from the field has a `dark-15` border (was `dark-45`). The field itself keeps its `dark-45` border.
+
+### Fixed
+
+- **Arrow keys move between days in the Calendar.** The arrow keys, Home / End and Page Up / Page Down did nothing: the calendar tracked the new day but never moved the browser's focus to it. They now move focus as expected in every calendar, including the DateRangePicker, and Enter picks the focused day.
+- **Calendar focus ring hugs the day.** A focused day showed a navy ring standing off the day circle with a white gap, cut off by the next day. The ring now sits just inside the circle, so it's whole on every day, the lime start and end days included.
+
 ## 2.0.1
 
 ### Breaking

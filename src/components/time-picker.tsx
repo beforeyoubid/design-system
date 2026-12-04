@@ -13,7 +13,7 @@ const triggerClasses = cn(
   "group flex cursor-pointer items-center justify-between gap-2 px-3 text-start data-popup-open:border-mint-45 data-popup-open:bg-mint-l4 data-popup-open:ring-3 data-popup-open:ring-mint-45/30"
 )
 
-const popoverClasses = "w-auto rounded-lg border-dark-45 p-0 shadow-md"
+const popoverClasses = "w-auto rounded-lg border-dark-15 p-0 shadow-md"
 
 function TriggerText({ text, placeholder }: { text: string; placeholder: string }) {
   return (

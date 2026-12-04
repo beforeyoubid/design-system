@@ -1,0 +1,65 @@
+/* Date range picker — component tokens.
+ * Set any component token (the name without the underscore) on :root or a section.
+ * Defaults are the shipped design. Edited by hand; our component (date-range-picker.tsx) reads these component tokens.
+ * The days themselves use the Calendar's tokens (calendar.css). */
+
+[data-slot="date-range-picker"] {
+  /* Height of the field. @ours */
+  --_date-range-picker-height: var(--date-range-picker-height, calc(var(--spacing) * 10));
+  /* Corner radius of the field. @ours */
+  --_date-range-picker-radius: var(--date-range-picker-radius, var(--radius-lg));
+  /* Horizontal padding of the field. @ours */
+  --_date-range-picker-padding-x: var(--date-range-picker-padding-x, calc(var(--spacing) * 3));
+  /* Fill colour of the field. @ours */
+  --_date-range-picker: var(--date-range-picker, var(--white));
+  /* Border colour of the field. @ours */
+  --_date-range-picker-border: var(--date-range-picker-border, var(--dark-45));
+  /* Text colour of the chosen range in the field. @ours */
+  --_date-range-picker-foreground: var(--date-range-picker-foreground, var(--dark-100));
+  /* Text colour of the placeholder. @ours */
+  --_date-range-picker-placeholder-foreground: var(--date-range-picker-placeholder-foreground, var(--dark-90));
+  /* Colour of the calendar icon. @ours */
+  --_date-range-picker-icon-foreground: var(--date-range-picker-icon-foreground, var(--dark-75));
+  /* Border colour of the field when focused. @ours */
+  --_date-range-picker-focus-border: var(--date-range-picker-focus-border, var(--mint-45));
+  /* Ring colour of the field when focused or open. @ours */
+  --_date-range-picker-focus-ring: var(--date-range-picker-focus-ring, color-mix(in oklab, var(--mint-45) 30%, transparent));
+  /* Border colour of the field while open. @ours */
+  --_date-range-picker-open-border: var(--date-range-picker-open-border, var(--mint-45));
+  /* Fill colour of the field while open. @ours */
+  --_date-range-picker-open: var(--date-range-picker-open, var(--mint-l4));
+  /* Text and icon colour of the field while open. @ours @on --_date-range-picker-open */
+  --_date-range-picker-open-foreground: var(--date-range-picker-open-foreground, var(--mint-75));
+  /* Fill colour of the field when disabled. @ours */
+  --_date-range-picker-disabled: var(--date-range-picker-disabled, var(--light-l2));
+}
+
+[data-slot="date-range-picker-content"] {
+  /* Corner radius of the panel. @ours */
+  --_date-range-picker-content-radius: var(--date-range-picker-content-radius, var(--radius-2xl));
+  /* Border colour of the panel. @ours */
+  --_date-range-picker-content-border: var(--date-range-picker-content-border, var(--light-l3));
+  /* Shadow of the panel. @ours */
+  --_date-range-picker-content-shadow: var(--date-range-picker-content-shadow, 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1));
+  /* Padding around the months and the footer. @ours */
+  --_date-range-picker-content-padding: var(--date-range-picker-content-padding, calc(var(--spacing) * 5));
+  /* Corner radius of the grey band at the ends of each week row (0 = square, as designed). @ours */
+  --_date-range-picker-content-range-radius: var(--date-range-picker-content-range-radius, 0);
+  /* Gap between months side by side. @ours */
+  --_date-range-picker-content-gap: var(--date-range-picker-content-gap, calc(var(--spacing) * 8));
+}
+
+[data-slot="date-range-picker-footer"] {
+  /* Colour of the line above the footer. @ours */
+  --_date-range-picker-footer-border: var(--date-range-picker-footer-border, var(--light-l3));
+  /* Vertical padding of the footer. @ours */
+  --_date-range-picker-footer-padding-y: var(--date-range-picker-footer-padding-y, calc(var(--spacing) * 4));
+  /* Text colour of the picked range in the footer. @ours */
+  --_date-range-picker-footer-foreground: var(--date-range-picker-footer-foreground, var(--navy));
+  /* Fill colour of the cancel button. @ours */
+  --_date-range-picker-footer-cancel: var(--date-range-picker-footer-cancel, var(--light-l2));
+  /* Fill colour of the cancel button when hovered. @ours */
+  --_date-range-picker-footer-cancel-hover: var(--date-range-picker-footer-cancel-hover, var(--light-l3));
+  /* Text colour of the cancel button. @ours @on --_date-range-picker-footer-cancel */
+  --_date-range-picker-footer-cancel-foreground: var(--date-range-picker-footer-cancel-foreground, var(--navy));
+}

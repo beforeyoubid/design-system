@@ -211,6 +211,9 @@ function CalendarDayButton({
 
   return (
     <Button
+      // The calendar moves focus by marking a day `focused`; the effect above
+      // needs this ref to move the browser's focus with it (arrow keys, Home/End, PageUp/PageDown).
+      ref={ref}
       variant="ghost"
       size="icon"
       data-day={day.date.toLocaleDateString(locale?.code)}
@@ -224,7 +227,7 @@ function CalendarDayButton({
       data-range-end={modifiers.range_end}
       data-range-middle={modifiers.range_middle}
       className={cn(
-        "relative isolate z-10 flex aspect-square size-auto w-full min-w-(--cell-size) flex-col gap-1 rounded-(--_calendar-day-radius) border-0 text-body-5 leading-none font-normal tracking-normal text-(--_calendar-day-foreground) normal-case shadow-none hover:bg-(--_calendar-day-hover) hover:text-(--_calendar-day-foreground) group-data-[outside=true]/day:text-(--_calendar-outside-foreground) data-[selected-single=true]:font-medium data-[range-end=true]:rounded-(--_calendar-day-radius) data-[range-end=true]:bg-(--_calendar-day-selected) data-[range-end=true]:text-(--_calendar-day-selected-foreground) data-[range-middle=true]:rounded-none data-[range-middle=true]:bg-(--_calendar-range) data-[range-middle=true]:text-(--_calendar-day-foreground) data-[range-start=true]:rounded-(--_calendar-day-radius) data-[range-start=true]:bg-(--_calendar-day-selected) data-[range-start=true]:text-(--_calendar-day-selected-foreground) data-[selected-single=true]:rounded-(--_calendar-day-radius) data-[selected-single=true]:bg-(--_calendar-day-selected) data-[selected-single=true]:text-(--_calendar-day-selected-foreground) dark:hover:text-foreground [&>span]:text-caption-2 [&>span]:opacity-70",
+        "relative isolate z-10 flex aspect-square size-auto w-full min-w-(--cell-size) flex-col gap-1 rounded-(--_calendar-day-radius) border-0 focus-visible:ring-inset focus-visible:ring-offset-0 text-body-5 leading-none font-normal tracking-normal text-(--_calendar-day-foreground) normal-case shadow-none hover:bg-(--_calendar-day-hover) hover:text-(--_calendar-day-foreground) group-data-[outside=true]/day:text-(--_calendar-outside-foreground) data-[selected-single=true]:font-medium data-[range-end=true]:rounded-(--_calendar-day-radius) data-[range-end=true]:bg-(--_calendar-day-selected) data-[range-end=true]:text-(--_calendar-day-selected-foreground) data-[range-middle=true]:rounded-none data-[range-middle=true]:bg-(--_calendar-range) data-[range-middle=true]:text-(--_calendar-day-foreground) data-[range-start=true]:rounded-(--_calendar-day-radius) data-[range-start=true]:bg-(--_calendar-day-selected) data-[range-start=true]:text-(--_calendar-day-selected-foreground) data-[selected-single=true]:rounded-(--_calendar-day-radius) data-[selected-single=true]:bg-(--_calendar-day-selected) data-[selected-single=true]:text-(--_calendar-day-selected-foreground) dark:hover:text-foreground [&>span]:text-caption-2 [&>span]:opacity-70",
         defaultClassNames.day,
         className
       )}
