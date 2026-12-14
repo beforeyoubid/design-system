@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import { expect, screen, userEvent, waitFor } from 'storybook/test'
 import { CalendarCheck, CircleCheck, Info, Trash2, TriangleAlert } from 'lucide-react'
 import { Button } from '../../components/button'
 import { ConfirmDialog } from '../../components/confirm-dialog'
@@ -259,4 +260,43 @@ export const Collapsible: Story = {
       </DialogContent>
     </Dialog>
   ),
+}
+
+export const OutsideClick: Story = {
+  name: 'Outside click keeps it open',
+  parameters: { docs: { description: { story: 'A click outside never closes a Dialog, so typed values stay. The ×, Esc and Cancel do. The backdrop dims the page without blurring it.' } } },
+  render: () => (
+    <Dialog>
+      <DialogTrigger render={<Button>Add note</Button>} />
+      <DialogContent>
+        <DialogHeader>
+          <DialogTitle>Add note</DialogTitle>
+        </DialogHeader>
+        <div className="grid gap-1.5">
+          <Label htmlFor="note">Note</Label>
+          <Input id="note" />
+        </div>
+        <DialogFooter>
+          <DialogClose render={<Button variant="tertiary">Cancel</Button>} />
+          <Button>Save</Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  ),
+  play: async ({ canvas }) => {
+    await userEvent.click(canvas.getByRole('button', { name: 'Add note' }))
+    const dialog = await screen.findByRole('dialog', { name: 'Add note' })
+    await userEvent.type(screen.getByLabelText('Note'), 'Roof leak')
+
+    const overlay = document.querySelector<HTMLElement>('[data-slot="dialog-overlay"]')!
+    await expect(getComputedStyle(overlay).backdropFilter).toBe('none')
+    await userEvent.click(overlay)
+    // Wait past the close animation: a closing dialog stays in the DOM for ~100ms.
+    await new Promise(resolve => setTimeout(resolve, 300))
+    await expect(dialog).toHaveAttribute('data-open')
+    await expect(screen.getByLabelText('Note')).toHaveValue('Roof leak')
+
+    await userEvent.click(screen.getByRole('button', { name: 'Close' }))
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument())
+  },
 }

@@ -7,6 +7,7 @@ import { ChevronDown } from "lucide-react"
 
 import { cn } from "@/lib/utils"
 import {
+  Dialog as DialogBase,
   DialogContent as DialogContentBase,
   DialogFooter as DialogFooterBase,
   DialogHeader as DialogHeaderBase,
@@ -44,8 +45,20 @@ const dialogContentVariants = cva(
   }
 )
 
+/**
+ * Stock `Dialog`, except a click outside doesn't close it, so typed values aren't
+ * lost. Esc, the × and a Cancel still close it. Pass
+ * `disablePointerDismissal={false}` to close on an outside click.
+ */
+function Dialog({ disablePointerDismissal = true, ...props }: React.ComponentProps<typeof DialogBase>) {
+  return <DialogBase disablePointerDismissal={disablePointerDismissal} {...props} />
+}
+
 type DialogContentProps = React.ComponentProps<typeof DialogContentBase> &
-  VariantProps<typeof dialogContentVariants>
+  VariantProps<typeof dialogContentVariants> & {
+    /** The × in the corner (default on). Hide it only when the footer has a Cancel or Close. */
+    showCloseButton?: boolean
+  }
 
 /** Stock `DialogContent` plus `size` (max width): `sm`, `md` (default), `lg`, `xl`. */
 function DialogContent({ className, size, ...props }: DialogContentProps) {
@@ -238,6 +251,7 @@ function DialogCollapsible({
 }
 
 export {
+  Dialog,
   DialogBody,
   DialogCollapsible,
   DialogContent,
